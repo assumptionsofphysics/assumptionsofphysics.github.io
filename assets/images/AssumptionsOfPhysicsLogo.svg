@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="3.65625in" height="3.322in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 3791.33 3444.73"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#373435;stroke-width:86.41;stroke-miterlimit:2.61313}
+    .fil0 {fill:none}
+    .fil1 {fill:#FEFEFE}
+   ]]>
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1999924714176">
+   <path class="fil0 str0" d="M43.21 1374.12c0,-184.93 829.37,-334.85 1852.46,-334.85 1023.09,0 1852.46,149.92 1852.46,334.85"/>
+   <path class="fil0 str0" d="M585.78 64.23c130.77,-130.77 823.23,349.68 1546.66,1073.11 723.43,723.43 1203.88,1415.9 1073.11,1546.66"/>
+   <path class="fil0 str0" d="M585.78 2684.01c-130.77,-130.77 349.68,-823.23 1073.11,-1546.66 723.43,-723.43 1415.9,-1203.88 1546.66,-1073.11"/>
+   <path class="fil1 str0" d="M1895.67 283.41c602.38,0 1090.71,488.33 1090.71,1090.71 0,301.12 -122.02,573.73 -319.35,771.06 -237.71,237.7 -363.53,307.52 -363.53,998.09l-815.66 0c0,-690.57 -127.2,-761.69 -363.33,-997.82 -197.4,-197.41 -319.54,-470.1 -319.54,-771.33 0,-602.38 488.33,-1090.71 1090.71,-1090.71z"/>
+   <line class="fil0 str0" x1="1453" y1="3274.96" x2="2338.34" y2= "3274.96" />
+   <line class="fil0 str0" x1="1552.78" y1="3401.52" x2="2238.56" y2= "3401.52" />
+   <path class="fil0 str0" d="M3748.12 1374.12c0,184.93 -829.37,334.85 -1852.46,334.85 -1023.09,0 -1852.46,-149.92 -1852.46,-334.85"/>
+   <path class="fil0 str0" d="M3205.55 2684.01c-130.77,130.77 -823.23,-349.68 -1546.66,-1073.11 -723.43,-723.43 -1203.88,-1415.9 -1073.11,-1546.66"/>
+   <path class="fil0 str0" d="M3205.55 64.23c130.77,130.77 -349.68,823.23 -1073.11,1546.66 -723.43,723.43 -1415.9,1203.88 -1546.66,1073.11"/>
+  </g>
+ </g>
+</svg>
